@@ -6,17 +6,19 @@ ScrapIt is a three-sided mobile marketplace connecting households and offices (S
 
 ## Project Structure
 
-- `mobile/` — React Native mobile application (Seller, Dealer, and Rider interfaces)
+- `mobile/` — React Native (Expo) mobile application (Seller, Dealer, and Rider interfaces)
 - `backend/` — Node.js and Express REST API, authentication, order state engine, and escrow ledger (MongoDB)
 - `ai-service/` — Python and TensorFlow service for scrap image classification and CNIC OCR
+- `admin-web/` — Web dashboard for KYC moderation, dispute resolution, and platform analytics
 
 ## Team Members
 
 - **Laheem Ayub** (L1F23BSSE0176) — Scrum Master, Mobile Frontend, UI/UX & Maps
 - **Muhammad Saad** (L1F23BSSE0177) — Backend APIs, Security/RBAC & Escrow Engine
-- **Muhammad Owais** (L1F23BSSE0145) — AI Computer Vision, OCR & Cloud Deployment
+- **Muhammad Owais** (L1F23BSSE0145) — AI Computer Vision, OCR, Admin Web & Cloud Deployment
 
 ## Git Workflow
 
 - `main` holds stable, reviewed code.
-- All work is done on feature branches (`feature/US-XX-short-name`) linked to GitHub Issues and merged into `main` via Pull Requests after peer review.
+- Work is organized using one feature branch per parent Jira User Story: `feature/SCRUM-XX-US-YY-short-name` (e.g., `feature/SCRUM-15-US-03-profile-setup`).
+- Commits follow Conventional Commits with the Jira key (`feat(SCRUM-15): ...`), and Pull Requests merge into `main` after peer review and test verification.

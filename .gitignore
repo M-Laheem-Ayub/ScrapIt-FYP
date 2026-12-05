@@ -162,7 +162,9 @@ mobile/android/
 mobile/ios/
 
 # Python / AI
+.agents/
 .venv/
+venv/
 __pycache__/
 *.pyc
 ai-service/datasets/
